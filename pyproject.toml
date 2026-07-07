@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-openai-bridge"
+version = "0.1.0"
+description = "Expose ComfyUI workflows as OpenAI-compatible API endpoints"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["openai_bridge*"]
